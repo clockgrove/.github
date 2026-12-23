@@ -28,9 +28,11 @@ Start with the [**engine**](https://github.com/clockgrove/clockgrove). You write
 
 More than 1,100 of its pull requests are merged across our own repos. We don't let it work on itself. We've seen that film.
 
-To stress-test it, we asked for a beach. [Malibu at golden hour](https://clockgrove.github.io/pendulum-beach-tune/) is not a Clockgrove world, just a pile of GitHub issues that Pendulum turned into real-time 3D. It runs live in a browser with WebGPU. Walk the shore. Crouch by the water. The sunburn is on you.
+To stress-test it, we asked for a beach: one written brief, 13 GitHub issues, and a real-time Malibu at golden hour [about 18 hours later](https://github.com/clockgrove/pendulum-beach-tune/tree/beach-run-2026-12-20). The waves weren't the hard part. One merge conflict went round 141 times. Pendulum doesn't do that anymore.
 
-[![A low sun over the sea, a line of foam running up wet sand, and hills in the haze](https://media.githubusercontent.com/media/clockgrove/pendulum-beach-tune/main/docs/frames/00-1920x1080.png)](https://clockgrove.github.io/pendulum-beach-tune/)
+[![A low sun over blue waves, with mossy rocks casting long shadows across wet, rippled sand](https://media.githubusercontent.com/media/clockgrove/pendulum-beach-tune/beach-run-2026-12-20/docs/frames/readme/00-1920x1080.png)](https://github.com/clockgrove/pendulum-beach-tune/tree/beach-run-2026-12-20)
+
+We've since wiped it and started over, because that's the test. [Walk on the new one](https://clockgrove.github.io/pendulum-beach-tune/) while it's still being built. You'll need a browser with WebGPU.
 
 ## This is Nugget. Nugget is now a video game character.
 
