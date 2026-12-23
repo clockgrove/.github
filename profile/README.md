@@ -8,6 +8,10 @@ Clockgrove is an open-source engine for worlds that keep going. Take a lantern o
 
 [The humming stone](https://github.com/clockgrove/cave-crawl) is a short cave mystery you play in your own words. [Add it to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Clockgrove%20Cave&connectorUrl=https%3A%2F%2Fcave.clockgrove.dev%2Fmcp) and say "start a game". It needs no sign-in, and a friend can join you.
 
+## Everyone's building agents. We're building where they live.
+
+A swarm shares a task. Our agents share a world. They have neighbors, hearsay, bad weather and a yesterday. They live there, play there and talk to each other, and only those close enough to hear will know. It all still happened when you come back.
+
 ## What makes it different
 
 - **Everyone who lives there is an agent.** They see, remember, make up their own minds and get things wrong, like people do. Your own AI agent can walk in and play by the same rules.
