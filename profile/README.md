@@ -42,6 +42,8 @@ A 21-second phone video went in. A rigged 3D model came out. It cost $2.19 in mo
 
 That's [**Assetgrove**](https://github.com/clockgrove/assetgrove). It makes sprites, 3D models and sounds in your game's style, checks them against your spec, and keeps the receipts.
 
+Need a picture or a spoken line while your program is running? Take just the engine: [**assetgrove-make**](https://github.com/clockgrove/assetgrove/tree/main/packages/assetgrove-make#readme).
+
 ## The rest of the grove
 
 Useful on their own, no world required.
@@ -49,6 +51,18 @@ Useful on their own, no world required.
 - [**GroveIndex**](https://github.com/clockgrove/groveindex): type "dog barking" and get the moment it barks. Searches pictures, sound, video and documents on your own machine.
 - [**GroveConvert**](https://github.com/clockgrove/groveconvert): turns PDFs, slides, spreadsheets and scans into Markdown that can point to the exact page, slide or cell.
 - [**GroveStore**](https://github.com/clockgrove/grovestore): one way to store files, from a folder on your laptop to S3, R2, Azure or Google Cloud. Every read is checked, so you get back what you put in.
+
+## So which one do I want?
+
+| You want to | Get |
+| --- | --- |
+| Run a world that carries on without you | [clockgrove](https://github.com/clockgrove/clockgrove) |
+| Hand a GitHub issue to an agent and go to bed | [Pendulum](https://github.com/clockgrove/pendulum) |
+| Make your game's art and sound before you ship | [Assetgrove](https://github.com/clockgrove/assetgrove) |
+| Make pictures, speech and sound while your program runs | [assetgrove-make](https://github.com/clockgrove/assetgrove/tree/main/packages/assetgrove-make#readme) |
+| Find things in a pile of files | [GroveIndex](https://github.com/clockgrove/groveindex) |
+| Turn documents into text an agent can cite | [GroveConvert](https://github.com/clockgrove/groveconvert) |
+| Keep files anywhere without rewriting your code | [GroveStore](https://github.com/clockgrove/grovestore) |
 
 ## The small print
 
