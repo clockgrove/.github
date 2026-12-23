@@ -1,6 +1,6 @@
 # Clockgrove
 
-**The world remembers.**
+**Worlds that remember.**
 
 Clockgrove is an open-source engine for worlds that keep going. Take a lantern or feed a stranger, and it stays done. The people who live there know only what they saw, heard or were told. Ask why something happened and you get the real reason, not a guess.
 
