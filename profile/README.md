@@ -49,7 +49,7 @@ Need a picture or a spoken line while your program is running? Take just the eng
 Useful on their own, no world required.
 
 - [**GroveIndex**](https://github.com/clockgrove/groveindex): type "dog barking" and get the moment it barks. Searches pictures, sound, video and documents on your own machine.
-- [**GroveConvert**](https://github.com/clockgrove/groveconvert): turns PDFs, slides, spreadsheets and scans into Markdown that can point to the exact page, slide or cell.
+- [**GroveConvert**](https://github.com/clockgrove/groveconvert): hand it nearly anything: PDFs, slides, spreadsheets, email, web pages, photos, podcasts, video. You get Markdown that points back to the exact page, cell or second.
 - [**GroveStore**](https://github.com/clockgrove/grovestore): one way to store files, from a folder on your laptop to S3, R2, Azure or Google Cloud. Every read is checked, so you get back what you put in.
 
 ## So which one do I want?
@@ -61,7 +61,7 @@ Useful on their own, no world required.
 | Make your game's art and sound before you ship | [Assetgrove](https://github.com/clockgrove/assetgrove) |
 | Make pictures, speech and sound while your program runs | [assetgrove-make](https://github.com/clockgrove/assetgrove/tree/main/packages/assetgrove-make#readme) |
 | Find things in a pile of files | [GroveIndex](https://github.com/clockgrove/groveindex) |
-| Turn documents into text an agent can cite | [GroveConvert](https://github.com/clockgrove/groveconvert) |
+| Turn files, recordings and web pages into text an agent can cite | [GroveConvert](https://github.com/clockgrove/groveconvert) |
 | Keep files anywhere without rewriting your code | [GroveStore](https://github.com/clockgrove/grovestore) |
 
 ## The small print
