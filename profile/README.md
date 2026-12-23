@@ -10,10 +10,6 @@ Clockgrove is an open-source engine for worlds that don't stop when you close th
 
 **Something under the hill is humming.** [The humming stone](https://github.com/clockgrove/cave-crawl) is a short cave mystery, played in your own words. [Add it to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Clockgrove%20Cave&connectorUrl=https%3A%2F%2Fcave.clockgrove.dev%2Fmcp) and say "start a game". No sign-in. Bring a friend, and decide between you who goes down in the dark.
 
-**Or go to the beach.** [Malibu at golden hour](https://clockgrove.github.io/pendulum-beach-tune/), live in any browser with WebGPU. Walk the shore. Crouch by the water. Coding agents built it from GitHub issues. The sunburn is on you.
-
-[![A low sun over the sea, a line of foam running up wet sand, and hills in the haze](https://media.githubusercontent.com/media/clockgrove/pendulum-beach-tune/main/docs/frames/00-1920x1080.png)](https://clockgrove.github.io/pendulum-beach-tune/)
-
 ## Everyone's giving agents tools. We gave them neighbors.
 
 Swarms share a task. Ours share a town, with hearsay, bad weather and a yesterday. When someone talks, only the people close enough hear it. News travels, and sometimes it gets things wrong. And it all still happened when you come back.
@@ -30,7 +26,11 @@ Start with the [**engine**](https://github.com/clockgrove/clockgrove). You write
 
 [**Pendulum**](https://github.com/clockgrove/pendulum) turns a GitHub issue into a reviewed, merged pull request. One agent builds it. A second one picks it apart. Your tests get the last word. It works with Claude Code, Codex or Copilot.
 
-More than 1,100 of its pull requests are merged across our own repos, beach included. We don't let it work on itself. We've seen that film.
+More than 1,100 of its pull requests are merged across our own repos. We don't let it work on itself. We've seen that film.
+
+To stress-test it, we asked for a beach. [Malibu at golden hour](https://clockgrove.github.io/pendulum-beach-tune/) is not a Clockgrove world, just a pile of GitHub issues that Pendulum turned into real-time 3D. It runs live in a browser with WebGPU. Walk the shore. Crouch by the water. The sunburn is on you.
+
+[![A low sun over the sea, a line of foam running up wet sand, and hills in the haze](https://media.githubusercontent.com/media/clockgrove/pendulum-beach-tune/main/docs/frames/00-1920x1080.png)](https://clockgrove.github.io/pendulum-beach-tune/)
 
 ## This is Nugget. Nugget is now a video game character.
 
