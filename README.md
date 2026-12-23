@@ -1,29 +1,24 @@
 # Clockgrove
 
-Clockgrove is an open-source platform for building persistent artificial-life worlds: places that keep time, change while nobody is watching, remember what happened, and give their inhabitants meaningful lives of their own.
+**Worlds that remember.**
 
-Our guiding idea is simple:
+Clockgrove is an open-source engine for worlds that keep going. Take a lantern or feed a stranger, and it stays done. The people who live there know only what they saw, heard or were told. Ask why something happened and you get the real reason, not a guess.
 
-> Build persistent worlds from deterministic physical truth and subjective, agentic cognition.
+## Play one now
 
-## Worlds that feel alive
+[The humming stone](https://github.com/clockgrove/cave-crawl) is a short cave mystery you play in your own words. [Add it to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Clockgrove%20Cave&connectorUrl=https%3A%2F%2Fcave.clockgrove.dev%2Fmcp) and say "start a game". It needs no sign-in, and a friend can join you.
 
-Clockgrove brings together:
+## What makes it different
 
-- persistent simulation, where time, weather, resources, movement, and growth continue to matter;
-- characters who perceive, remember, form beliefs, build relationships, and learn from experience;
-- conversations grounded in what each character knows and has lived through;
-- inspectable history, so important events and behaviors can be traced back to their causes; and
-- safe creative tools for shaping worlds without giving AI unchecked control over their reality.
+- **It keeps its own record.** Every change has a cause, and the whole history can be replayed exactly. AI can speak, plan and suggest. It never decides what is true.
+- **People have a point of view.** Go down into the dark while a friend waits upstairs, and you each come back with a different true story.
+- **Time doesn't wait for you.** Weather turns, crops ripen and food spoils while nobody is watching.
+- **One world, many ways in.** The same world can be text, pictures, sound or 3D, in a chat app or a browser.
 
-The simulation remains the source of truth. AI can reason, speak, plan, and propose actions, while the world itself stays consistent, testable, and understandable.
+## Make your own
 
-## Meet Raccoon World
+- [**clockgrove**](https://github.com/clockgrove/clockgrove): the engine and its tools. A world is a set of files you write, and it runs in your own cloud account.
+- [**threejs**](https://github.com/clockgrove/threejs) and [**godot**](https://github.com/clockgrove/godot): show a world in 3D.
+- [**console**](https://github.com/clockgrove/console): run a world you own.
 
-Clockgrove's first reference world is a cozy Pacific Northwest raccoon neighborhood. Rain changes comfort and resources, food appears and disappears, plants grow, neighbors learn from one another, and relationships influence what happens next.
-
-It is a small world designed to explore a big question: what becomes possible when a digital place has continuity, memory, and inhabitants whose experiences genuinely matter?
-
-## Growing the grove
-
-Clockgrove is under active development. We are currently building the foundations for persistent simulation, memorable characters, and worlds that can grow richer over time.
+Clockgrove hasn't reached 1.0, so things still change between versions. [See the latest release](https://github.com/clockgrove/clockgrove/releases/latest).
