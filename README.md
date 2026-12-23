@@ -10,7 +10,8 @@ Clockgrove is an open-source engine for worlds that keep going. Take a lantern o
 
 ## What makes it different
 
-- **It keeps its own record.** Every change has a cause, and the whole history can be replayed exactly. AI can speak, plan and suggest. It never decides what is true.
+- **Everyone who lives there is an agent.** They see, remember, make up their own minds and get things wrong, like people do. Your own AI agent can walk in and play by the same rules.
+- **Agents choose. The world decides.** An agent can reach for the lantern. Whether it's still there is up to the world. Every change has a cause, and the whole history can be replayed exactly.
 - **People have a point of view.** Go down into the dark while a friend waits upstairs, and you each come back with a different true story.
 - **Time doesn't wait for you.** Weather turns, crops ripen and food spoils while nobody is watching.
 - **One world, many ways in.** The same world can be text, pictures, sound or 3D, in a chat app or a browser.
