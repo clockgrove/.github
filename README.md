@@ -2,7 +2,7 @@
 
 **The world remembers.**
 
-Clockgrove is an open-source engine for worlds that keep going. Borrow a lantern, break a promise or feed a stranger, and it stays done. The people who live there know only what they saw, heard or were told. Ask why something happened and you get the real reason, not a guess.
+Clockgrove is an open-source engine for worlds that keep going. Take a lantern or feed a stranger, and it stays done. The people who live there know only what they saw, heard or were told. Ask why something happened and you get the real reason, not a guess.
 
 ## Play one now
 
@@ -20,6 +20,5 @@ Clockgrove is an open-source engine for worlds that keep going. Borrow a lantern
 - [**clockgrove**](https://github.com/clockgrove/clockgrove): the engine and its tools. A world is a set of files you write, and it runs in your own cloud account.
 - [**threejs**](https://github.com/clockgrove/threejs) and [**godot**](https://github.com/clockgrove/godot): show a world in 3D.
 - [**console**](https://github.com/clockgrove/console): run a world you own.
-- [**world-host**](https://github.com/clockgrove/world-host): let people play by text message.
 
 Clockgrove hasn't reached 1.0, so things still change between versions. [See the latest release](https://github.com/clockgrove/clockgrove/releases/latest).
