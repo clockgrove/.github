@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/clockgrove/.github/main/profile/icon.png" width="120" height="120" alt="A smiling clock in a round tree, with a small tree on each side">
+
 # Clockgrove
 
 **Worlds that remember.**
