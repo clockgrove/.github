@@ -68,4 +68,4 @@ Useful on their own, no world required.
 
 ## The small print
 
-It's all open source, and it runs on your machine or in your accounts. The engine, its clients and GroveIndex aren't at 1.0 yet, so expect the furniture to move.
+It's all open source, and it runs on your machine or in your accounts. The engine and its clients aren't at 1.0 yet, so expect the furniture to move.
